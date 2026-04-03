@@ -1248,14 +1248,6 @@ export default function Home() {
                 ) : null}
               </div>
 
-              <div style={subPanelStyle}>
-                <strong>Einmalig in Supabase prüfen</strong>
-                <ul style={{ margin: 0, paddingLeft: 18, lineHeight: 1.6 }}>
-                  <li>Project URL und Publishable Key in `.env` eintragen</li>
-                  <li>`http://localhost:3000/auth/callback` als Redirect URL hinterlegen</li>
-                  <li>Danach diese Seite mit `Strg + F5` neu laden</li>
-                </ul>
-              </div>
             </div>
           )
         ) : (
